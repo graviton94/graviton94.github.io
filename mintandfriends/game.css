@@ -28,3 +28,27 @@
 .hub-install{font-family:system-ui,sans-serif;font-size:.85rem}
 .game-main footer p{font-size:inherit;margin:3px 0}
 @media(max-width:520px){.game-main .brand-game{display:none}}
+
+/* Localized entry pages: show actual gameplay and installation before secondary navigation. */
+.game-landing .game-main{max-width:820px}
+.game-landing .site{margin-bottom:18px}
+.launch-hero{display:grid;align-items:center;grid-template-columns:minmax(0,1fr) minmax(0,.92fr);gap:clamp(20px,4vw,42px);margin:0 0 20px}
+.launch-copy{min-width:0}
+.launch-copy h1{margin:0 0 10px;text-wrap:balance}
+.launch-copy .intro{line-height:1.55;margin:0 0 14px;font-size:clamp(.94rem,2.4vw,1.08rem);text-wrap:pretty}
+.launch-primary{margin:0}
+.launch-primary .install-link{min-height:48px;padding:10px 17px;justify-content:center;font-size:1rem}
+.launch-showcase{margin:0;min-width:0;overflow:hidden;border:1px solid var(--line);border-radius:16px}
+.launch-showcase img{width:100%;height:auto;display:block}
+.launch-showcase figcaption{padding:7px 11px;line-height:1.4;color:var(--soft);font-size:.8rem}
+.localized-game .language-links{margin:0 0 12px}
+.localized-game .launch-videos{margin:0 0 20px}
+@media (max-width:600px){
+ .game-landing{padding-top:16px}
+ .game-landing .site{margin-bottom:12px;padding-bottom:8px}
+ .launch-hero{grid-template-columns:1fr;gap:12px;margin-bottom:16px}
+ .launch-copy h1{font-size:clamp(1.35rem,5vw,1.7rem);line-height:1.24}
+ .launch-copy .intro{margin-bottom:11px}
+ .launch-primary .install-link{display:flex;width:100%}
+ .launch-showcase{max-width:380px;width:100%;justify-self:center}
+}
