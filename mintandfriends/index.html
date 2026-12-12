@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="ko">
-<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>민트앤프렌즈: 방치형 머지 힐링 | Mint &amp; Friends</title>
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>민트앤프렌즈: 정원 꾸미기 머지 퍼즐 | Mint &amp; Friends</title>
 <meta name="description" content="아이템을 합쳐 동물 친구들의 부탁을 들어주고, 별을 모아 나만의 정원을 꾸미는 힐링 머지 게임.">
 <meta property="og:title" content="민트앤프렌즈 · Mint &amp; Friends"><meta property="og:description" content="합치고, 돕고, 꾸미는 힐링 정원"><meta property="og:image" content="https://graviton94.github.io/mintandfriends/img/ko-feature.webp">
 <link rel="stylesheet" href="../style.css">
@@ -13,15 +13,34 @@
 .install-link{display:inline-flex;align-items:center;min-height:44px;padding:8px 16px;margin:0 0 14px;border-radius:10px;background:var(--moss);color:var(--paper);font:600 .95rem/1.4 system-ui,sans-serif;text-decoration:none}
 .install-link:hover{text-decoration:underline}
 .install-link:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+.language-links{display:flex;flex-wrap:wrap;gap:6px;margin:14px 0 26px}
+.language-links a,.trailer-link{display:inline-flex;align-items:center;min-height:44px;padding:6px 11px;border:1px solid var(--line);border-radius:10px;line-height:1.35}
+.language-links a:focus-visible,.trailer-link:focus-visible,.game-language:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+.game-actions{display:flex;align-items:stretch;flex-wrap:wrap;gap:8px;margin:0 0 14px}
+.game-actions .install-link{margin:0}
+.game-language{scroll-margin-top:16px}
+.game-language + .game-language{border-top:1px solid var(--line);padding-top:22px;margin-top:30px}
 </style></head>
 <body><main>
-<div class="site"><a href="../"><b>당신의 하루 · Your Day</b></a><span><a href="#en">English</a> · <a href="mailto:ruahn49@gmail.com">문의 · Contact</a></span></div>
+<div class="site"><a href="../"><b>당신의 하루 · Your Day</b></a><span><a href="mailto:ruahn49@gmail.com">문의 · Contact</a></span></div>
 
-<section id="ko">
+<nav class="language-links" aria-label="언어 선택 · Languages">
+  <a lang="ko" hreflang="ko" href="#ko">한국어</a>
+  <a lang="en" hreflang="en" href="#en">English</a>
+  <a lang="ja" hreflang="ja" href="#ja">日本語</a>
+  <a lang="es" hreflang="es" href="#es">Español</a>
+  <a lang="id" hreflang="id" href="#id">Bahasa Indonesia</a>
+  <a lang="vi" hreflang="vi" href="#vi">Tiếng Việt</a>
+</nav>
+
+<section class="game-language" id="ko" lang="ko" tabindex="-1">
 <img class="hero" src="img/ko-feature.webp" alt="민트앤프렌즈: 합치고, 돕고, 꾸미는 힐링 정원" width="1024" height="500">
-<h1>민트앤프렌즈</h1>
+<h1>민트앤프렌즈: 정원 꾸미기 머지 퍼즐</h1>
 <p class="soft">토끼 민트와 허브 친구들이 사는 작은 정원. 아이템을 합쳐 친구들의 부탁을 들어주고, 별을 모아 정원을 하나씩 꾸며요.</p>
-<a class="install-link" href="https://play.google.com/store/apps/details?id=io.github.graviton94.mintandfriends&amp;utm_source=studio_site&amp;utm_medium=referral&amp;utm_campaign=mint_launch_website">Google Play에서 설치</a>
+  <div class="game-actions">
+    <a class="install-link" href="https://play.google.com/store/apps/details?id=io.github.graviton94.mintandfriends&amp;hl=ko&amp;gl=KR&amp;utm_source=studio_site&amp;utm_medium=referral&amp;utm_campaign=mint_launch_website">Google Play에서 설치</a>
+    <a class="trailer-link" href="https://www.youtube.com/watch?v=ugO9s0wj3L8">공식 트레일러 보기</a>
+  </div>
 <div class="shots">
 <img src="img/ko-1-merge.webp" alt="같은 것끼리 합치기" loading="lazy" width="432" height="768">
 <img src="img/ko-2-garden.webp" alt="나만의 정원 꾸미기" loading="lazy" width="432" height="768">
@@ -51,11 +70,14 @@
 <p class="soft"><a href="privacy/">개인정보처리방침</a> · <a href="privacy/#delete">계정 삭제</a> · <a href="terms/">이용약관</a></p>
 </section>
 
-<section id="en">
-<h2>Mint &amp; Friends</h2>
+<section class="game-language" id="en" lang="en" tabindex="-1">
+<h2>Mint &amp; Friends: Merge Garden</h2>
 <img class="hero" src="img/en-feature.webp" alt="Mint &amp; Friends: merge, help friends, decorate" width="1024" height="500">
 <p class="soft">A little garden where Mint the bunny and her herb-named friends live. Merge items to help your friends, collect stars and decorate the garden piece by piece.</p>
-<a class="install-link" lang="en" href="https://play.google.com/store/apps/details?id=io.github.graviton94.mintandfriends&amp;utm_source=studio_site&amp;utm_medium=referral&amp;utm_campaign=mint_launch_website">Get it on Google Play</a>
+  <div class="game-actions">
+    <a class="install-link" href="https://play.google.com/store/apps/details?id=io.github.graviton94.mintandfriends&amp;hl=en&amp;utm_source=studio_site&amp;utm_medium=referral&amp;utm_campaign=mint_launch_website">Get it on Google Play</a>
+    <a class="trailer-link" href="https://www.youtube.com/watch?v=ok1TBh6HUKE">Watch the official trailer</a>
+  </div>
 <div class="shots">
 <img src="img/en-1-merge.webp" alt="Merge matching items" loading="lazy" width="432" height="768">
 <img src="img/en-2-garden.webp" alt="Decorate your garden" loading="lazy" width="432" height="768">
@@ -84,6 +106,43 @@
 </div>
 <p class="soft"><a href="privacy/#en">Privacy policy · account deletion</a> · <a href="terms/#en">Terms of service</a></p>
 </section>
+
+<section class="game-language" id="ja" lang="ja" tabindex="-1">
+  <h2>ミント＆フレンズ：マージで庭づくり</h2>
+  <p class="soft">花やおやつをマージして、動物の友だちのお願いをかなえよう。集めた星で、四季を楽しめる自分だけの庭を飾れます。アプリを閉じている間もコインがたまります。</p>
+  <div class="game-actions">
+    <a class="install-link" href="https://play.google.com/store/apps/details?id=io.github.graviton94.mintandfriends&amp;hl=ja&amp;gl=JP&amp;utm_source=studio_site&amp;utm_medium=referral&amp;utm_campaign=mint_launch_website">Google Play で入手</a>
+    <a class="trailer-link" href="https://www.youtube.com/watch?v=cAGPTlbTNXk">公式トレーラーを見る</a>
+  </div>
+</section>
+
+<section class="game-language" id="es" lang="es" tabindex="-1">
+  <h2>Mint &amp; Friends: Jardín Fusión</h2>
+  <p class="soft">Combina flores y dulces para ayudar a tus amigos animales. Consigue estrellas y decora tu jardín a lo largo de las cuatro estaciones. Tu jardín sigue generando monedas incluso cuando cierras el juego.</p>
+  <div class="game-actions">
+    <a class="install-link" href="https://play.google.com/store/apps/details?id=io.github.graviton94.mintandfriends&amp;hl=es&amp;utm_source=studio_site&amp;utm_medium=referral&amp;utm_campaign=mint_launch_website">Descargar en Google Play</a>
+    <a class="trailer-link" href="https://www.youtube.com/watch?v=SE4TL5aICCU">Ver el tráiler oficial</a>
+  </div>
+</section>
+
+<section class="game-language" id="id" lang="id" tabindex="-1">
+  <h2>Mint &amp; Friends: Kebun Santai</h2>
+  <p class="soft">Gabungkan bunga dan camilan untuk memenuhi permintaan teman-teman hewan. Kumpulkan bintang dan hias kebunmu dalam empat musim. Kebunmu tetap menghasilkan koin meski kamu tidak sedang bermain.</p>
+  <div class="game-actions">
+    <a class="install-link" href="https://play.google.com/store/apps/details?id=io.github.graviton94.mintandfriends&amp;hl=id&amp;gl=ID&amp;utm_source=studio_site&amp;utm_medium=referral&amp;utm_campaign=mint_launch_website_id">Unduh di Google Play</a>
+    <a class="trailer-link" href="https://www.youtube.com/watch?v=9WVmvhqCj4Q">Tonton cuplikan resmi</a>
+  </div>
+</section>
+
+<section class="game-language" id="vi" lang="vi" tabindex="-1">
+  <h2>Mint &amp; Friends: Vườn Bình Yên</h2>
+  <p class="soft">Ghép hoa và đồ ăn nhẹ để giúp các bạn thú, rồi dùng sao để trang trí khu vườn qua bốn mùa. Vườn vẫn tích xu ngay cả khi bạn đã thoát trò chơi.</p>
+  <div class="game-actions">
+    <a class="install-link" href="https://play.google.com/store/apps/details?id=io.github.graviton94.mintandfriends&amp;hl=vi&amp;gl=VN&amp;utm_source=studio_site&amp;utm_medium=referral&amp;utm_campaign=mint_launch_website_vi">Tải trên Google Play</a>
+    <a class="trailer-link" href="https://www.youtube.com/watch?v=EAYY6jMfcPU">Xem trailer chính thức</a>
+  </div>
+</section>
+
 <footer>문의 · Contact <a href="mailto:ruahn49@gmail.com">ruahn49@gmail.com</a> · <a href="../about/">운영 원칙 · About</a></footer>
 </main></body>
 </html>
