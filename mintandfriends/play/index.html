@@ -159,8 +159,8 @@ function updateSeasons(){
 $('play').href=playURL.href;
 function shareshare(){
  if(!canonicalPublicDemo)return null;
- let link=new URL(canonicalPublicDemo); if(link.protocol!=='https:')return null;
- link.searchParams.set('src','shared');link.searchParams.set('p',puzzles[index].id);link.searchParams.set('lang',lang);return link;
+ let link=new URL('share/'+lang+'/',canonicalPublicDemo); if(link.protocol!=='https:')return null;
+ link.searchParams.set('p',puzzles[index].id);return link;
 }
 function draw(merged=-1){
  const t=copy[lang],p=puzzles[index],won=state.stage==='won';
