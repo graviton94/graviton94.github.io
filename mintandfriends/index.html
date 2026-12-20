@@ -74,18 +74,5 @@
 </div>
 <footer><p><a href="/mintandfriends/privacy/">개인정보처리방침</a> · <a href="/mintandfriends/privacy/#delete">계정 삭제</a> · <a href="/mintandfriends/terms/">이용약관</a></p>
 <p><a href="/about/">운영 원칙 · About</a> · <a href="mailto:ruahn49@gmail.com">문의 · Contact</a></p></footer>
-</main><script>
-(() => {
-  if (!document.referrer) return;
-  let host;
-  try { host = new URL(document.referrer).hostname.toLowerCase(); } catch { return; }
-  if (host !== 'getindieapps.com' && host !== 'www.getindieapps.com') return;
-  const button = document.getElementById('hub-play-primary');
-  const url = new URL(button.href);
-  url.searchParams.set('utm_source', 'getindieapps');
-  url.searchParams.set('utm_campaign', 'mint_hub_primary');
-  url.searchParams.set('referrer', 'utm_source=getindieapps&utm_medium=referral&utm_campaign=mint_hub_primary');
-  button.href = url.href;
-})();
-</script></body>
+</main></body>
 </html>
