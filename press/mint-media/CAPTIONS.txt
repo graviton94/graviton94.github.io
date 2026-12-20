@@ -10,3 +10,13 @@ onsen/ — Snowy Hot Spring Tea Party promotional cards, not standalone Android 
 editorial/ — 본편 화면 기반 기사 삽입용 16:9 편집본(한국어). 모바일 원본과 구별해서 표기해 주세요.
 mobile/ — 문구·크롭 없는 세로 Android 실화면. 합치기 영문 UI, 연못·별빛 언덕·일기는 본편 프리뷰 빌드 한글 UI.
 onsen/ — 눈꽃 온천 다과회 홍보용 카드. 마을 카드는 꾸민 전용 맵 프리뷰, 키아트 및 스토리는 일러스트. 기간: 2027.1.1–1.31.
+
+
+Story angles / 취재·소개 포인트
+1. 합치기에서 꾸미기까지: 같은 꽃과 간식을 합쳐 부탁을 해결하고 별을 받아 첫 장식을 놓아요. 한 정원의 여덟 곳을 채우면 랜드마크와 다음 정원이 열려요. 별빛 언덕 카드의 두 장면은 햇살 텃밭과 완성된 별빛 언덕으로, 서로 다른 정원입니다.
+2. 같은 장소, 내 취향: 다리나 보트의 디자인을 바꿔요. 16:9 연못 카드 하단 확대는 해당 Android 캡처에서 잘라낸 부분이며, 특별 디자인은 다이아로 구매합니다.
+3. 그림 일기와 친구 편지: 옛 정원사의 그림 일기와 동물 친구의 이야기가 정원을 완성할 때마다 조금씩 이어져요.
+4. 다시 가꾸는 재미: 재단장해도 모은 디자인·랜드마크·친구·이야기는 남고, 황금 씨앗으로 다음 회차를 빠르게 시작할 수 있어요. 모바일 첫 장식은 무자막 홍보용 캡처 영상에서 추출한 프레임, 재단장은 실제 영문 UI입니다.
+5. 눈꽃 온천 다과회: 2027.1.1–1.31. 두 번째 구역에 들어선 플레이어가 방문하는 별도 겨울 이벤트 정원입니다. 유자 족욕통과 눈 덮인 등불 같은 전용 장식으로 온천마을을 꾸밉니다. 마을 카드와 일러스트·키아트는 구분해서 표기해 주세요.
+
+English: Merge matching items to help friends, spend stars to decorate and finish gardens, choose the look of each fixed spot, and uncover the old gardener’s illustrated diary. Redecoration keeps unlocked designs, landmarks, friends and story; Golden Seeds help the next round grow faster. The January event is a separate snowy hot-spring garden available after reaching the second area. Dates only: January 1–31, 2027.
