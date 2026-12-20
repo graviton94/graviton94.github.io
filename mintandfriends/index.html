@@ -26,6 +26,10 @@
 <header class="site"><a href="/"><b>당신의 하루 · Your Day</b></a><a href="mailto:ruahn49@gmail.com">문의 · Contact</a></header>
 <h1>Mint &amp; Friends</h1>
 <p class="intro">꽃을 합쳐 나만의 정원을 꾸미는 힐링 머지 게임.<br><span lang="en">Merge flowers and make a cozy garden of your own.</span></p>
+<div class="game-actions">
+  <a class="install-link" id="hub-play-primary" href="https://play.google.com/store/apps/details?id=io.github.graviton94.mintandfriends&amp;utm_source=studio_site&amp;utm_medium=referral&amp;utm_campaign=mint_hub_primary&amp;referrer=utm_source%3Dstudio_site%26utm_medium%3Dreferral%26utm_campaign%3Dmint_hub_primary">Google Play에서 설치 <span lang="en">· Get the Android game</span></a>
+  <a class="trailer-link" href="/mintandfriends/play/">웹 맛보기 <span lang="en">· Browser preview</span></a>
+</div>
 <nav class="language-links" aria-label="언어 선택 · Choose language">
   <a lang="ko" hreflang="ko" href="/mintandfriends/ko/">한국어</a>
   <a lang="en" hreflang="en" href="/mintandfriends/en/">English</a>
@@ -34,7 +38,7 @@
   <a lang="id" hreflang="id" href="/mintandfriends/id/">Bahasa Indonesia</a>
   <a lang="vi" hreflang="vi" href="/mintandfriends/vi/">Tiếng Việt</a>
 </nav>
-<p><a class="hub-install" href="/mintandfriends/play/">설치 없이 민트의 눈 오는 날 체험하기 <span lang="en">· Play Mint’s Snow Day in your browser</span></a></p>
+
 <img class="hero" src="/mintandfriends/img/ko-feature.webp" alt="" width="1024" height="500">
 <div class="language-grid">
 <section class="language-card" id="ko" lang="ko">
@@ -70,5 +74,18 @@
 </div>
 <footer><p><a href="/mintandfriends/privacy/">개인정보처리방침</a> · <a href="/mintandfriends/privacy/#delete">계정 삭제</a> · <a href="/mintandfriends/terms/">이용약관</a></p>
 <p><a href="/about/">운영 원칙 · About</a> · <a href="mailto:ruahn49@gmail.com">문의 · Contact</a></p></footer>
-</main></body>
+</main><script>
+(() => {
+  if (!document.referrer) return;
+  let host;
+  try { host = new URL(document.referrer).hostname.toLowerCase(); } catch { return; }
+  if (host !== 'getindieapps.com' && host !== 'www.getindieapps.com') return;
+  const button = document.getElementById('hub-play-primary');
+  const url = new URL(button.href);
+  url.searchParams.set('utm_source', 'getindieapps');
+  url.searchParams.set('utm_campaign', 'mint_hub_primary');
+  url.searchParams.set('referrer', 'utm_source=getindieapps&utm_medium=referral&utm_campaign=mint_hub_primary');
+  button.href = url.href;
+})();
+</script></body>
 </html>
