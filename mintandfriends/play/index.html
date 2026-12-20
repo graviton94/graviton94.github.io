@@ -97,7 +97,9 @@ const observedHosts=[];
 try{if(document.referrer)observedHosts.push(new URL(document.referrer).hostname);}catch{}
 const hostedSource=(name)=>observedHosts.some(h=>h===name||h.endsWith('.'+name));
 const detected=hostedSource('pixelpicked.com')?'pixelpicked':(hostedSource('just1more.games')||url.searchParams.get('utm_source')==='just1more.games')?'just1more':hostedSource('youtube.com')||hostedSource('youtu.be')?'youtube':hostedSource('pinterest.com')?'pinterest':hostedSource('graviton94.github.io')||!observedHosts.length?'studio_site':'other';
-const ref=allowedSrc.includes(url.searchParams.get('src'))?url.searchParams.get('src'):detected;
+const explicitSource=url.searchParams.get('src');
+// Preserve shared or unlabelled traffic; disambiguate the existing Pemo article link only.
+const ref=explicitSource==='press'&&hostedSource('pemo.jp')?'pemo':allowedSrc.includes(explicitSource)?explicitSource:detected;
 const rootId='io.github.graviton94.mintandfriends';
 const playURL=new URL('https://play.google.com/store/apps/details');
 playURL.searchParams.set('id',rootId);
