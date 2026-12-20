@@ -75,5 +75,27 @@
 </div>
 <footer><p><a href="/mintandfriends/privacy/">개인정보처리방침</a> · <a href="/mintandfriends/privacy/#delete">계정 삭제</a> · <a href="/mintandfriends/terms/">이용약관</a></p>
 <p><a href="/about/">운영 원칙 · About</a> · <a href="mailto:ruahn49@gmail.com">문의 · Contact</a></p></footer>
-</main></body>
+</main>
+<script id="known-listing-referrer">
+(() => {
+  "use strict";
+  const appId = "io.github.graviton94.mintandfriends";
+  let inbound;
+  try { inbound = new URL(document.referrer); } catch { return; }
+  if (inbound.protocol !== "https:" || !["getindieapps.com","www.getindieapps.com"].includes(inbound.hostname)) return;
+  for (const a of document.querySelectorAll("#hub-play-primary, a.hub-install")) {
+    const url = new URL(a.href);
+    if (url.origin !== "https://play.google.com" || url.pathname !== "/store/apps/details" || url.searchParams.get("id") !== appId) continue;
+    const tag = new URLSearchParams(url.searchParams.get("referrer") || "");
+    const originalCampaign = tag.get("utm_campaign") || "";
+    if (tag.get("utm_source") !== "studio_site" || tag.get("utm_medium") !== "referral" || !/^mint_(?:hub_primary|launch_hub_(?:ko|en|ja|es|id|vi))$/.test(originalCampaign)) continue;
+    const locale = originalCampaign.startsWith("mint_launch_hub_") ? originalCampaign.split("_").at(-1) : "primary";
+    const fields = {utm_source:"getindieapps",utm_medium:"referral",utm_campaign:"mint_getindieapps_hub_"+locale};
+    for (const [k,v] of Object.entries(fields)) { url.searchParams.set(k,v); tag.set(k,v); }
+    url.searchParams.set("referrer",tag.toString());
+    a.href = url.href;
+  }
+})();
+</script>
+</body>
 </html>
