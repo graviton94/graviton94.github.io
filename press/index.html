@@ -34,9 +34,25 @@
 .media-story{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:14px 0 28px}.media-story article{border:1px solid var(--line);border-radius:14px;padding:16px;background:var(--panel)}.media-story h4{margin:0}.media-story p{margin:.4em 0}.media-story [lang=en]{font-size:.88rem;color:var(--soft)}
 #press-media .event-editorial{margin-bottom:20px} #press-media .event-editorial img{aspect-ratio:16/9}
 @media(max-width:500px){.media-story{grid-template-columns:1fr}}
+.press-showcase{margin:0 0 26px}
+.press-showcase>h2{margin:0 0 8px;font-size:1.12rem;letter-spacing:.01em}
+.press-showcase-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.press-showcase figure{margin:0;min-width:0;overflow:hidden;border:1px solid var(--line);border-radius:16px;background:var(--panel)}
+.press-showcase img{display:block;width:100%;height:auto;aspect-ratio:16/9}
+.press-showcase figcaption{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:5px 12px;padding:9px 13px}
+.press-showcase figcaption a{font-weight:700}
+.press-showcase figcaption small{color:var(--soft)}
+@media(max-width:700px){.press-showcase-list{grid-template-columns:1fr;gap:12px}}
 </style></head><body class="studio-portfolio"><main>
 <header class="top"><a class="brand" href="/">당신의 하루 스튜디오 · Your Day Studio</a><nav aria-label="언어 / Languages"><a href="#ko" lang="ko">한국어</a><a href="#en" lang="en">English</a><a href="#ja" lang="ja">日本語</a><a href="#es" lang="es">Español</a><a href="#vi" lang="vi">Tiếng Việt</a><a href="#id" lang="id">Bahasa Indonesia</a></nav></header>
 <div class="media-jump"><a href="#press-editorial">기사 가로형 · 16:9</a><a href="#press-mobile">모바일 실화면</a><a href="#press-onsen">온천 이벤트</a><a href="#press-media" lang="en">Media downloads</a></div>
+<section class="press-showcase" id="press-hero" aria-labelledby="press-hero-title">
+<h2 id="press-hero-title">대표 홍보 이미지 <span lang="en">/ Key visuals</span></h2>
+<div class="press-showcase-list">
+<figure><a href="/press/mint-media/hero/garden-hero-ko.webp" download><img src="/press/mint-media/hero/garden-hero-ko.webp" width="1920" height="1080" decoding="async" alt="별빛 언덕의 망원경 랜드마크와 민트. 별을 모아 나만의 정원."></a><figcaption><span>본편 홍보 이미지 <small lang="en">· Main game key visual</small></span><a href="#press-editorial">기사용 자료</a></figcaption></figure>
+<figure><a href="/press/mint-media/hero/onsen-hero-ko.webp" download><img src="/press/mint-media/hero/onsen-hero-ko.webp" width="1920" height="1080" loading="lazy" decoding="async" alt="눈꽃 온천 다과회. 눈 내리는 온천마을의 유자 족욕통과 민트. 2027년 1월 1일부터 31일까지."></a><figcaption><span>온천 홍보 이미지 <small lang="en">· Event key visual</small></span><a href="#press-onsen">이벤트 자료</a></figcaption></figure>
+</div><p><small>게임 화면과 공식 에셋을 활용한 홍보용 편집 이미지입니다. 민트앤프렌즈 · 당신의 하루 스튜디오. <span lang="en">Promotional compositions using official game footage and art.</span></small></p>
+</section>
 <section id="ko" lang="ko" class="catalog">
 <header class="intro"><p class="kicker">1인 개발 스튜디오</p><h1>스튜디오 프레스킷</h1><p>사계절 정원부터 알림이 터지는 게임까지. 작은 화면에서 짧은 손놀림이 각기 다른 재미로 이어지는 작품을 만듭니다.</p>
 <div class="actions"><a class="action primary" href="/press/your-day-studio-press-kit.zip" download>보도자료 한 번에 받기</a><a class="action secondary" href="/#ko">전체 작품 보기</a></div></header>
@@ -88,7 +104,7 @@
 </section>
 <section id="press-media" class="catalog" aria-labelledby="press-media-title">
 <header class="intro"><p class="kicker">MINT &amp; FRIENDS · YOUR DAY STUDIO</p><h2 id="press-media-title">민트앤프렌즈 미디어 자료 <span lang="en">/ Media library</span></h2>
-<p>이미지를 누르면 원본 크기로 내려받을 수 있습니다. 이미지 제공: 당신의 하루 스튜디오.</p><p lang="en">Select a card to download the full-size file. Image credit: Your Day Studio.</p><div class="actions"><a class="action primary" href="/press/mint-media/mint-and-friends-media.zip?v=2" download>미디어 ZIP · Download all</a><a class="action secondary" href="/press/mint-media/CAPTIONS.txt?v=2" download>캡션과 출처 · Captions &amp; credits</a></div></header>
+<p>이미지를 누르면 원본 크기로 내려받을 수 있습니다. 이미지 제공: 당신의 하루 스튜디오.</p><p lang="en">Select a card to download the full-size file. Image credit: Your Day Studio.</p><div class="actions"><a class="action primary" href="/press/mint-media/mint-and-friends-media.zip?v=2" download>기사·실화면·이벤트 ZIP · Media archive</a><a class="action secondary" href="/press/mint-media/CAPTIONS.txt?v=2" download>캡션과 출처 · Captions &amp; credits</a></div></header>
 <section class="shelf press-section" id="press-story"><h3>어떤 게임인가요? <span lang="en">/ What you do in the game</span></h3><div class="media-story">
 <article><h4>합치기 한 번이 첫 장식으로</h4><p>같은 꽃과 간식을 합쳐 동물 친구의 부탁을 들어주면 별을 받아요. 별로 8곳을 채우면 랜드마크와 다음 정원이 열려요.</p><p lang="en">Merge to help animal friends, earn stars, and fill eight decoration spots to unlock a landmark and the next garden.</p><a href="/press/mint-media/editorial/starlight-hill-ko.webp?v=2" download>첫 장식과 완성된 정원 · Starting and finishing a garden</a></article>
 <article><h4>같은 정원도 완성 모습은 다르게</h4><p>같은 자리에 나무 다리나 꽃 장식 다리를 고를 수 있어요. 구입한 디자인은 다시 바꿔 끼우고, 친구 정원에 놀러 가 각자의 선택을 구경할 수 있어요.</p><p lang="en">Pick each spot’s design, swap unlocked styles, and see your friends’ versions of the same garden.</p><a href="/press/mint-media/editorial/pond-comparison-ko.webp?v=2" download>연못 디자인 비교 · Compare the pond designs</a></article>
