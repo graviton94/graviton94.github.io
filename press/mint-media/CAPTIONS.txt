@@ -20,3 +20,10 @@ Story angles / 취재·소개 포인트
 5. 눈꽃 온천 다과회: 2027.1.1–1.31. 두 번째 구역에 들어선 플레이어가 방문하는 별도 겨울 이벤트 정원입니다. 유자 족욕통과 눈 덮인 등불 같은 전용 장식으로 온천마을을 꾸밉니다. 마을 카드와 일러스트·키아트는 구분해서 표기해 주세요.
 
 English: Merge matching items to help friends, spend stars to decorate and finish gardens, choose the look of each fixed spot, and uncover the old gardener’s illustrated diary. Redecoration keeps unlocked designs, landmarks, friends and story; Golden Seeds help the next round grow faster. The January event is a separate snowy hot-spring garden available after reaching the second area. Dates only: January 1–31, 2027.
+
+
+Typography / 프레스킷 글꼴 기준
+- KO, EN, ES, ID: Jua (the game default).
+- JA: Mochiy Pop One (game: MochiyPop). VI: Nunito (game: NunitoVi).
+- Keep the official drawn game and event logos. Apply the locale's font only to added headings, dates and captions. Do not replace typography inside unaltered game screenshots.
+- 본문과 SNS 카드의 제목·날짜·캡션 문구에는 게임 글꼴을 사용합니다. 공식 그림 로고와 게임 UI는 그대로 보존합니다.
