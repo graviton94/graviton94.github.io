@@ -108,3 +108,5 @@
  .garden-devlog{grid-template-columns:68px minmax(0,1fr);gap:12px}
  .garden-devlog-art img{height:87px}
 }
+
+html[lang="ko"] .game-landing,html[lang="ko"] .game-hub{word-break:keep-all}
