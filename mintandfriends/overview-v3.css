@@ -78,3 +78,28 @@ footer .policies{display:flex;flex-wrap:wrap;gap:8px 14px;width:100%;font-size:1
 @media(max-width:640px){.header-nav{width:calc(100% - 24px)}.copy{padding:17px 19px}.site{min-height:46px}.cover-nav{margin-top:12px}}
 .slide-track .mat > img.slide-image,.slide-track a.slide-image > img{width:100%;max-width:none;height:auto;max-height:none;aspect-ratio:9/16;object-fit:contain;border-radius:0;margin:0}
 .slide-track .slide{align-self:start}
+
+/* Keep the page in one bounded column. Only each gallery may scroll sideways. */
+main{display:grid;grid-template-columns:minmax(0,1fr);gap:clamp(28px,5vw,46px);min-inline-size:0}
+main > :is(section,nav,footer){margin-block:0;min-inline-size:0;max-inline-size:100%}
+.hero :is(.copy,.hero-art),.slide-track,.slide-toolbar,.cover-nav{min-inline-size:0}
+.hero-art img{max-inline-size:100%}
+.copy,.feature,.story{overflow-wrap:anywhere}
+.copy .lede{margin-block:16px 20px}
+.feature{padding:clamp(20px,3.5vw,36px)}
+.cover-nav{column-gap:9px;row-gap:9px;padding-block:2px}
+.cover-nav a{max-inline-size:100%;min-height:40px}
+.slide-toolbar{margin-block:14px 16px}
+.slide-track{gap:16px}
+.story .clarify,.feature .section-copy{margin-block:0 16px}
+main section[id]{scroll-margin-top:20px}
+@media(max-width:640px){
+ .site,.header-nav,main{inline-size:calc(100% - 28px);max-inline-size:100%}
+ main{gap:28px}
+ .copy{padding:22px 20px 25px}
+ .cover-nav{gap:8px}
+ .cover-nav a{padding:6px 10px;min-height:40px}
+ .slide-track{gap:13px}
+ .slide-toolbar{gap:8px}
+ .slide-hint{min-inline-size:0}
+}
