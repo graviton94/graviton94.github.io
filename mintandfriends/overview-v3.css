@@ -103,3 +103,5 @@ main section[id]{scroll-margin-top:20px}
  .slide-toolbar{gap:8px}
  .slide-hint{min-inline-size:0}
 }
+
+.title-tag.has-app-icon{align-items:center;gap:9px}.app-title-icon{display:inline-block;width:25px;height:25px;flex:none;border-radius:7px;vertical-align:middle}
