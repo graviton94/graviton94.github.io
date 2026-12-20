@@ -1,0 +1,12 @@
+Mint & Friends: Merge Garden / 민트앤프렌즈
+Credit / 이미지 제공: Your Day Studio (당신의 하루 스튜디오)
+https://graviton94.github.io/press/
+Android: https://play.google.com/store/apps/details?id=io.github.graviton94.mintandfriends
+
+editorial/ — 1920×1080, 16:9. Korean captions on three cards. The Merge & Decorate card has no added text and shows full English and Korean UI side by side. Article layouts assembled from Android main-game previews. The artwork layouts are not raw screenshots.
+mobile/ — Uncropped Android gameplay captures, with no added captions. The merge board is English UI. The pond, hill and diary captures have Korean UI and come from the Android main-game preview build.
+onsen/ — Snowy Hot Spring Tea Party promotional cards, not standalone Android screenshots. The village card includes the decorated event-map preview. The key art and Story are promotional illustrations. Event dates: January 1–31, 2027.
+
+editorial/ — 본편 화면 기반 기사 삽입용 16:9 편집본(한국어). 모바일 원본과 구별해서 표기해 주세요.
+mobile/ — 문구·크롭 없는 세로 Android 실화면. 합치기 영문 UI, 연못·별빛 언덕·일기는 본편 프리뷰 빌드 한글 UI.
+onsen/ — 눈꽃 온천 다과회 홍보용 카드. 마을 카드는 꾸민 전용 맵 프리뷰, 키아트 및 스토리는 일러스트. 기간: 2027.1.1–1.31.
