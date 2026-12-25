@@ -181,7 +181,13 @@ function draw(merged=-1){
  const logoSrc=localLogo[lang]||originalLogo;if($('site-logo').getAttribute('src')!==logoSrc)$('site-logo').src=logoSrc;
  $('eyebrow').textContent=t.eye;$('title').textContent=t.title;$('language').value=lang;$('language').setAttribute('aria-label',t.langLabel);$('levels').setAttribute('aria-label',t.puzzle);$('board').setAttribute('aria-label',t.boardLabel);$('scene').setAttribute('aria-label',t.sceneLabel);$('result').setAttribute('aria-label',t.prizeLabel);playURL.searchParams.set('hl',lang);
  const locCountry={de:'DE',tr:'TR'}[lang];const campaignSuffix=locCountry?'_'+lang:'';
- [playURL,playEntryURL].forEach((u,i)=>{if(locCountry)u.searchParams.set('gl',locCountry);else u.searchParams.delete('gl');u.searchParams.set('referrer',new URLSearchParams({utm_source:ref,utm_medium:'playable_demo',utm_campaign:'mints_snow_day'+(i?'_entry':'')+campaignSuffix}).toString())});$('play').href=playURL.href;
+ [playURL,playEntryURL].forEach((u,i)=>{
+  if(locCountry)u.searchParams.set('gl',locCountry);else u.searchParams.delete('gl');
+  const attribution=new URLSearchParams({utm_source:ref,utm_medium:'playable_demo',utm_campaign:'mints_snow_day'+(i?'_entry':'')+campaignSuffix});
+  // The Play Console uses top-level UTM parameters; keep the same encoded install referrer too.
+  attribution.forEach((value,key)=>u.searchParams.set(key,value));
+  u.searchParams.set('referrer',attribution.toString());
+ });$('play').href=playURL.href;
  playEntryURL.searchParams.set('hl',lang);$('play-entry').href=playEntryURL.href;$('play-entry').textContent=entryLabels[lang]||entryLabels.en;
  levels.forEach((b,i)=>{b.textContent=(i+1)+' · '+t.names[i];b.setAttribute('aria-pressed',String(i===index));b.classList.toggle('done',completed.has(i));});
  $('request').textContent=prize?t.finished:won?t.thanks:t.request;
