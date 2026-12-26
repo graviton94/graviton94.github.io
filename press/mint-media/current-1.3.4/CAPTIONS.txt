@@ -1,0 +1,24 @@
+Mint & Friends – 1.3.4 (1124), code 325daf3, capture commit 5e9f83b. All screenshots are test-save preview captures, not physical-device photos. No user save or server data. The garden-bloom and 13_card images are promotional compositions. No unreleased friend assets, test friend codes, or daily-task UI included. Credits: Your Day Studio.
+01_merge_board: Merge flowers and treats
+02_deliver_stars: Fulfil a request and collect stars
+03_decor_window: Choose decorations
+04b_landmark_done: Complete a garden landmark
+05_starry_autumn_night: Starlight Hill on an autumn night
+06a_starry_winter_snow: Starlight Hill in winter snow
+06b_yard_spring_day: Sunny Yard in spring
+06c_yard_winter_night: Sunny Yard on a winter night
+07a_wardrobe: Mint’s wardrobe
+07b_photo_studio: Photo studio
+08a_meet_basil: Meet Basil
+08b_meet_sage: Meet Sage
+09_diary_first_page: The first diary page
+10_collection: Collection album
+11a_graduation_garden: Graduation garden
+11b_renewal_party: Garden renovation celebration
+12a_trip: Friend Trips
+12b_postcards: Travel log and postcards
+12c_photo_cards: Collected photo cards
+14_onsen_notice: January 1–31 hot spring event notice (preview)
+16_onsen_garden: Decorated hot spring garden (preview)
+13_card_16x9: Decorate and complete a landmark – editorial layout
+13_card_4x5: Decorate and complete a landmark – social layout
