@@ -98,6 +98,13 @@ try{if(document.referrer)observedHosts.push(new URL(document.referrer).hostname)
 const hostedSource=(name)=>observedHosts.some(h=>h===name||h.endsWith('.'+name));
 const detected=hostedSource('game-loop.com')?'gameloop':hostedSource('pixelpicked.com')?'pixelpicked':(hostedSource('just1more.games')||url.searchParams.get('utm_source')==='just1more.games')?'just1more':hostedSource('youtube.com')||hostedSource('youtu.be')?'youtube':hostedSource('pinterest.com')?'pinterest':hostedSource('graviton94.github.io')||!observedHosts.length?'studio_site':'other';
 const explicitSource=url.searchParams.get('src');
+// Same complete, unambiguous campaign-tag policy as ../attribution-v1.js.
+const campaignKeys=['utm_source','utm_medium','utm_campaign'];
+const tagged=campaignKeys.map(k=>url.searchParams.get(k)||'');
+const taggedAttribution=campaignKeys.every(k=>url.searchParams.getAll(k).length===1)&&
+ tagged.every(v=>/^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,79}$/.test(v))&&
+ /^(mint_|kr[0-9]+_|ep[0-9]+_|onsen_|trailer_)/i.test(tagged[2])
+ ?new URLSearchParams(campaignKeys.map((k,i)=>[k,tagged[i]])):null;
 // Preserve shared or unlabelled traffic; disambiguate the existing Pemo article link only.
 const ref=explicitSource==='press'&&hostedSource('pemo.jp')?'pemo':allowedSrc.includes(explicitSource)?explicitSource:detected;
 const rootId='io.github.graviton94.mintandfriends';
@@ -183,7 +190,7 @@ function draw(merged=-1){
  const locCountry={de:'DE',tr:'TR'}[lang];const campaignSuffix=locCountry?'_'+lang:'';
  [playURL,playEntryURL].forEach((u,i)=>{
   if(locCountry)u.searchParams.set('gl',locCountry);else u.searchParams.delete('gl');
-  const attribution=new URLSearchParams({utm_source:ref,utm_medium:'playable_demo',utm_campaign:'mints_snow_day'+(i?'_entry':'')+campaignSuffix});
+  const attribution=taggedAttribution||new URLSearchParams({utm_source:ref,utm_medium:'playable_demo',utm_campaign:'mints_snow_day'+(i?'_entry':'')+campaignSuffix});
   // The Play Console uses top-level UTM parameters; keep the same encoded install referrer too.
   attribution.forEach((value,key)=>u.searchParams.set(key,value));
   u.searchParams.set('referrer',attribution.toString());

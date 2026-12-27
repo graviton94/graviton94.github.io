@@ -1,4 +1,4 @@
-/* Preserve explicitly tagged campaign links through the public intro/devlog to Google Play.
+/* Preserve explicitly tagged campaign links through the public intro/devlog to Google Play or the playable demo.
    No cookies, localStorage, requests, referrer reading, or visitor identifiers. */
 (() => {
   const keys = ['utm_source', 'utm_medium', 'utm_campaign'];
@@ -12,6 +12,7 @@
   const attribution = new URLSearchParams(keys.map((k, i) => [k, tagged[i]]));
   const app = 'io.github.graviton94.mintandfriends';
   const ownPages = /^\/mintandfriends\/(ko|en|ja|es|id|vi|de|tr)\/(?:devlog\/)?(?:index\.html)?$/;
+  const playableDemo = /^\/mintandfriends\/play\/(?:index\.html)?$/;
   for (const link of document.querySelectorAll('a[href]')) {
     const raw = link.getAttribute('href');
     if (!raw || raw.startsWith('#')) continue;
@@ -22,7 +23,7 @@
       for (const [key, value] of attribution) url.searchParams.set(key, value);
       url.searchParams.set('referrer', attribution.toString());
       link.setAttribute('href', url.href);
-    } else if (url.origin === page.origin && ownPages.test(url.pathname)) {
+    } else if (url.origin === page.origin && (ownPages.test(url.pathname) || playableDemo.test(url.pathname))) {
       for (const [key, value] of attribution) url.searchParams.set(key, value);
       link.setAttribute('href', url.pathname + url.search + url.hash);
     }
